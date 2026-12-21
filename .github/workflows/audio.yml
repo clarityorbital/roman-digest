@@ -1,0 +1,46 @@
+name: Copy issue audio
+
+# When an issue is published, copy its narration from Google Drive to audio/NNN.mp3 so the website
+# can play it. Run it by hand from the Actions tab to retry an issue that failed.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'issues/*.json'
+      - '.github/workflows/audio.yml'
+      - '.github/scripts/fetch-audio.sh'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install ffmpeg
+        run: command -v ffmpeg || { sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg; }
+      - name: Fetch and compress
+        run: .github/scripts/fetch-audio.sh
+      - name: Commit
+        if: always()
+        run: |
+          git add -A audio 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          names=$(git diff --cached --name-only | sed -E 's#audio/([0-9]+)\.mp3#\1#' | paste -sd, - | sed 's/,/, /g')
+          git commit -q -m "Audio: issue $names"
+          # index.json is committed moments after an issue, so main may have moved on.
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

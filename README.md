@@ -16,5 +16,7 @@ the paper itself before you cite or rely on anything here.
   `https://scixplorer.org/abs/<bibcode>/abstract`. `must` lists priority papers as
   `[bibcode, title, why]` and `also` lists passing mentions and news as `[bibcode, title, note]`.
   `audio`, when present, links to an AI-narrated reading of the issue.
+- `audio/NNN.mp3`: that reading, compressed for speech. `.github/workflows/audio.yml` adds it after an
+  issue is published.
 
 The papers belong to their authors; this repository holds only short summaries and links.
