@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "updated": "2026-12-21",
+ "issues": [
+  {
+   "issue": "003",
+   "date": "2026-12-21",
+   "window": "Dec 21, 2026",
+   "headline": "Roman finds 1.5× Euclid’s strong lenses.",
+   "papers": 7
+  },
+  {
+   "issue": "002",
+   "date": "2026-12-20",
+   "window": "Dec 19, 2026",
+   "headline": "Roman starts catching supernovae.",
+   "papers": 7
+  },
+  {
+   "issue": "001",
+   "date": "2026-12-18",
+   "window": "Dec 7 – 18, 2026",
+   "headline": "Roman’s first science lands.",
+   "papers": 22
+  }
+ ]
+}
