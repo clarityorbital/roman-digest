@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "since": "2026-12-07",
- "updated": "2026-12-21",
- "issue": "003",
- "papers": 31,
- "roman_data": 15,
+ "updated": "2026-12-22",
+ "issue": "004",
+ "papers": 39,
+ "roman_data": 23,
  "unsorted": 0,
- "per_week": 16,
+ "per_week": 18,
  "goals": [
   {
    "key": "supernovae",
@@ -42,10 +42,22 @@
    "name": "Lensing and dark matter",
    "what": "How gravity bends light, to weigh dark matter and trace the growth of structure",
    "group": "decadal",
-   "papers": 5,
-   "roman_data": 3,
+   "papers": 7,
+   "roman_data": 5,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261235507Q",
+     "title": "The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at z=1.45 behind ACT-CL J0330.9-5228",
+     "issue": "004",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261233956N",
+     "title": "Galaxy-scale strong-lens candidates in Roman commissioning imaging",
+     "issue": "004",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261229317L",
      "title": "A first look at galaxy-scale strong lenses with Roman",
@@ -93,10 +105,16 @@
    "name": "Planets by microlensing",
    "what": "The census of cold and free-floating planets toward the Galactic bulge",
    "group": "decadal",
-   "papers": 2,
-   "roman_data": 1,
+   "papers": 3,
+   "roman_data": 2,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261234368R",
+     "title": "Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints",
+     "issue": "004",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261227726H",
      "title": "An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey",
@@ -139,10 +157,28 @@
    "name": "Galaxies and cosmic dawn",
    "what": "How galaxies and their black holes formed and grew",
    "group": "wider",
-   "papers": 9,
-   "roman_data": 6,
+   "papers": 12,
+   "roman_data": 9,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261231550S",
+     "title": "Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at z≈2.2 and 1.6",
+     "issue": "004",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261235053T",
+     "title": "Has Roman Broken the Universe? First Photometric Candidates and Extreme Value Statistics at z>6",
+     "issue": "004",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261235443S",
+     "title": "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
+     "issue": "004",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261229528L",
      "title": "A unified galaxy model for UV and Hα emission at z > 4 from JWST to Roman and SPHEREx",
@@ -204,10 +240,22 @@
    "name": "Stars and nearby galaxies",
    "what": "The Milky Way, its neighbors and the distance scale",
    "group": "wider",
-   "papers": 4,
-   "roman_data": 1,
+   "papers": 6,
+   "roman_data": 3,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261230788T",
+     "title": "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
+     "issue": "004",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261234154T",
+     "title": "Protoplanetary Disks and Outflows in the First Public Roman Images of Orion and NGC 3324",
+     "issue": "004",
+     "roman_data": true
+    },
     {
      "bib": "2026A&A...715A.466M",
      "title": "Theoretical pulsation properties of RR Lyrae and Type II Cepheids in the JWST and Roman photometric systems",
@@ -311,6 +359,12 @@
    "date": "2026-12-21",
    "papers": 7,
    "roman_data": 2
+  },
+  {
+   "issue": "004",
+   "date": "2026-12-22",
+   "papers": 8,
+   "roman_data": 8
   }
  ],
  "firsts": [
@@ -337,6 +391,18 @@
    "title": "A first look at galaxy-scale strong lenses with Roman",
    "issue": "003",
    "text": "First look at galaxy-scale strong lenses"
+  },
+  {
+   "bib": "2026arXiv261235507Q",
+   "title": "The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at z=1.45 behind ACT-CL J0330.9-5228",
+   "issue": "004",
+   "text": "First detailed source reconstruction of a strong lens"
+  },
+  {
+   "bib": "2026arXiv261235443S",
+   "title": "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
+   "issue": "004",
+   "text": "First look at grism spectroscopy"
   }
  ],
  "predictions": [
@@ -369,6 +435,18 @@
    "title": "An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey",
    "issue": "003",
    "text": "About 88,000 detectable microlensing events in the Galactic bulge survey"
+  },
+  {
+   "bib": "2026arXiv261235053T",
+   "title": "Has Roman Broken the Universe? First Photometric Candidates and Extreme Value Statistics at z>6",
+   "issue": "004",
+   "text": "At least one galaxy at z ∼ 15 in the deep tier of the wide-area survey"
+  },
+  {
+   "bib": "2026arXiv261230788T",
+   "title": "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
+   "issue": "004",
+   "text": "45 to 190 T dwarfs in the wide prism tier of the time-domain survey"
   }
  ],
  "records": [

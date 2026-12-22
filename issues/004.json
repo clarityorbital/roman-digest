@@ -165,5 +165,46 @@
  "audio": {
   "url": "https://drive.google.com/file/d/1oyIrnjtGJaXkDJWfaBgrXvb_3iE7BeyW/view?usp=sharing",
   "minutes": 4
+ },
+ "tags": {
+  "2026arXiv261234368R": {
+   "goal": "microlensing",
+   "roman_data": true
+  },
+  "2026arXiv261233956N": {
+   "goal": "lensing",
+   "roman_data": true
+  },
+  "2026arXiv261235507Q": {
+   "goal": "lensing",
+   "roman_data": true,
+   "first": "First detailed source reconstruction of a strong lens"
+  },
+  "2026arXiv261235443S": {
+   "goal": "galaxies",
+   "roman_data": true,
+   "first": "First look at grism spectroscopy"
+  },
+  "2026arXiv261235053T": {
+   "goal": "galaxies",
+   "roman_data": true,
+   "records": {
+    "galaxy_z": 10.5
+   },
+   "predicts": "At least one galaxy at z ∼ 15 in the deep tier of the wide-area survey"
+  },
+  "2026arXiv261231550S": {
+   "goal": "galaxies",
+   "roman_data": true
+  },
+  "2026arXiv261234154T": {
+   "goal": "stars",
+   "roman_data": true
+  },
+  "2026arXiv261230788T": {
+   "goal": "stars",
+   "roman_data": true,
+   "predicts": "45 to 190 T dwarfs in the wide prism tier of the time-domain survey"
+  }
  }
 }
