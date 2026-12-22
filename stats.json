@@ -1,0 +1,400 @@
+{
+ "schema": 1,
+ "since": "2026-12-07",
+ "updated": "2026-12-21",
+ "issue": "003",
+ "papers": 31,
+ "roman_data": 15,
+ "unsorted": 0,
+ "per_week": 16,
+ "goals": [
+  {
+   "key": "supernovae",
+   "name": "Supernovae",
+   "what": "Type Ia supernovae as distance markers for the expansion of the universe",
+   "group": "decadal",
+   "papers": 3,
+   "roman_data": 2,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026arXiv261229326G",
+     "title": "A Higher Precision Distance to a z>2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization",
+     "issue": "003",
+     "roman_data": false
+    },
+    {
+     "bib": "2026TNSAN.372....1V",
+     "title": "Roman WFI Prism Near-Infrared Spectrum of SN 2026zjg, a Normal SN Ia at ~+30 d",
+     "issue": "002",
+     "roman_data": true
+    },
+    {
+     "bib": "2026TNSAN.377....1C",
+     "title": "AT 2026aniw: a photometrically classified Type Ia supernova at z ~ 1.0 in Roman WFI commissioning imaging of the PFAC field",
+     "issue": "002",
+     "roman_data": true
+    }
+   ]
+  },
+  {
+   "key": "lensing",
+   "name": "Lensing and dark matter",
+   "what": "How gravity bends light, to weigh dark matter and trace the growth of structure",
+   "group": "decadal",
+   "papers": 5,
+   "roman_data": 3,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026arXiv261229317L",
+     "title": "A first look at galaxy-scale strong lenses with Roman",
+     "issue": "003",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261217930T",
+     "title": "The High-Latitude Wide-Area Imaging Survey of the Nancy Grace Roman Space Telescope",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026PhRvD.114l3523C",
+     "title": "Tomographic weak lensing simulations with dynamical dark energy",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261225143F",
+     "title": "A new era in strong gravitational lensing: The first cluster lens model from Roman imaging and spectroscopy",
+     "issue": "001",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261225358F",
+     "title": "Weak Lensing with the Nancy Grace Roman Space Telescope: Disentangling Abell 3128 from the Background Clusters along the Line of Sight",
+     "issue": "001",
+     "roman_data": true
+    }
+   ]
+  },
+  {
+   "key": "clustering",
+   "name": "Galaxy clustering",
+   "what": "Baryon acoustic oscillations and 3D maps of galaxies, to time the expansion",
+   "group": "decadal",
+   "papers": 0,
+   "roman_data": 0,
+   "stage": "waiting",
+   "list": []
+  },
+  {
+   "key": "microlensing",
+   "name": "Planets by microlensing",
+   "what": "The census of cold and free-floating planets toward the Galactic bulge",
+   "group": "decadal",
+   "papers": 2,
+   "roman_data": 1,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026arXiv261227726H",
+     "title": "An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey",
+     "issue": "003",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261219240T",
+     "title": "The Roman GBTDS Commissioning Catalog",
+     "issue": "001",
+     "roman_data": true
+    }
+   ]
+  },
+  {
+   "key": "coronagraph",
+   "name": "Coronagraph",
+   "what": "Blocking a star’s light to see its planets directly",
+   "group": "demo",
+   "papers": 2,
+   "roman_data": 0,
+   "stage": "papers",
+   "list": [
+    {
+     "bib": "2026arXiv261216517S",
+     "title": "Modeling scattered and thermal emission light curves of exoplanets with Saturn-like rings",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261209920L",
+     "title": "Experimental Validation of High-Order Dithering for Improved Post-Processing in Space-Based Coronagraphic Observations",
+     "issue": "001",
+     "roman_data": false
+    }
+   ]
+  },
+  {
+   "key": "galaxies",
+   "name": "Galaxies and cosmic dawn",
+   "what": "How galaxies and their black holes formed and grew",
+   "group": "wider",
+   "papers": 9,
+   "roman_data": 6,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026arXiv261229528L",
+     "title": "A unified galaxy model for UV and Hα emission at z > 4 from JWST to Roman and SPHEREx",
+     "issue": "003",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261229068L",
+     "title": "A Pathfinder Study of High-z Galaxies with Roman: Candidate GN-z11 Analogs at z∼10 and Luminosity Functions, Pairs, and Clustering at z∼5–10",
+     "issue": "003",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261225589W",
+     "title": "Lyman-α emitter clustering in 3 dimensions during the epoch of reionization: forecasts for Roman",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026PASJ...78.2095S",
+     "title": "Transient signatures of star–envelope collisions in little red dots",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261227363L",
+     "title": "RomanXYZ II: The discovery of a z∼1 LRD from the Roman Space Telescope Commissioning Data",
+     "issue": "001",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261227364Z",
+     "title": "RomanXYZ I. Galaxies and the Cosmic Web at Cosmic Noon from Roman Commissioning Grism Spectroscopy",
+     "issue": "001",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261222850B",
+     "title": "Quiescent Maximus: A first look at the most massive quiescent galaxies with Roman",
+     "issue": "001",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261225342L",
+     "title": "PFAC-z8: A Compact, UV-luminous Galaxy Candidate at z≈8.7 in the Roman PFAC Deep Field",
+     "issue": "001",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261227213K",
+     "title": "A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations",
+     "issue": "001",
+     "roman_data": true
+    }
+   ]
+  },
+  {
+   "key": "stars",
+   "name": "Stars and nearby galaxies",
+   "what": "The Milky Way, its neighbors and the distance scale",
+   "group": "wider",
+   "papers": 4,
+   "roman_data": 1,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026A&A...715A.466M",
+     "title": "Theoretical pulsation properties of RR Lyrae and Type II Cepheids in the JWST and Roman photometric systems",
+     "issue": "002",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261224988G",
+     "title": "Searching for Semi-relativistic Hypervelocity Stars with the Euclid and Roman Space Telescopes",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261208216H",
+     "title": "New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors",
+     "issue": "001",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261219237T",
+     "title": "First Distance Measurements to a Galaxy from the Roman Space Telescope: The Fornax Dwarf FCC 25",
+     "issue": "001",
+     "roman_data": true
+    }
+   ]
+  },
+  {
+   "key": "transients",
+   "name": "The changing sky",
+   "what": "Things that flare, fade or move, apart from Type Ia supernovae",
+   "group": "wider",
+   "papers": 3,
+   "roman_data": 1,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026arXiv261229773N",
+     "title": "A Comparative Study of Machine Learning Approaches for Transient Detection in Roman Space Telescope Simulations",
+     "issue": "003",
+     "roman_data": false
+    },
+    {
+     "bib": "2026TNSAN.359....1K",
+     "title": "RAPID Discovery of Transients in the Roman Commissioning Data",
+     "issue": "002",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261220845L",
+     "title": "Localizing Two Nearby Tidal Disruption Events to within a Few Parsecs of Their Host Centers with HST",
+     "issue": "001",
+     "roman_data": false
+    }
+   ]
+  },
+  {
+   "key": "tools",
+   "name": "Data and tools",
+   "what": "Software, catalogs and calibration",
+   "group": "wider",
+   "papers": 3,
+   "roman_data": 1,
+   "stage": "data",
+   "list": [
+    {
+     "bib": "2026arXiv261229503U",
+     "title": "GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning",
+     "issue": "003",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261213605M",
+     "title": "Pixel Clarity: Exploring, Coloring and Sharing Large Astronomical Images in the Cloud, Shown with Nancy Grace Roman Space Telescope Data",
+     "issue": "001",
+     "roman_data": true
+    },
+    {
+     "bib": "2026romanrept..979O",
+     "title": "Roman I&T data conversion: HDF5 to ASDF converter",
+     "issue": "001",
+     "roman_data": false
+    }
+   ]
+  }
+ ],
+ "by_issue": [
+  {
+   "issue": "001",
+   "date": "2026-12-18",
+   "papers": 20,
+   "roman_data": 10
+  },
+  {
+   "issue": "002",
+   "date": "2026-12-20",
+   "papers": 4,
+   "roman_data": 3
+  },
+  {
+   "issue": "003",
+   "date": "2026-12-21",
+   "papers": 7,
+   "roman_data": 2
+  }
+ ],
+ "firsts": [
+  {
+   "bib": "2026arXiv261225358F",
+   "title": "Weak Lensing with the Nancy Grace Roman Space Telescope: Disentangling Abell 3128 from the Background Clusters along the Line of Sight",
+   "issue": "001",
+   "text": "First weak-lensing analysis"
+  },
+  {
+   "bib": "2026arXiv261225143F",
+   "title": "A new era in strong gravitational lensing: The first cluster lens model from Roman imaging and spectroscopy",
+   "issue": "001",
+   "text": "First strong-lensing model of a galaxy cluster"
+  },
+  {
+   "bib": "2026arXiv261219237T",
+   "title": "First Distance Measurements to a Galaxy from the Roman Space Telescope: The Fornax Dwarf FCC 25",
+   "issue": "001",
+   "text": "First distance to a galaxy"
+  },
+  {
+   "bib": "2026arXiv261229317L",
+   "title": "A first look at galaxy-scale strong lenses with Roman",
+   "issue": "003",
+   "text": "First look at galaxy-scale strong lenses"
+  }
+ ],
+ "predictions": [
+  {
+   "bib": "2026arXiv261227363L",
+   "title": "RomanXYZ II: The discovery of a z∼1 LRD from the Roman Space Telescope Commissioning Data",
+   "issue": "001",
+   "text": "Hundreds to thousands more little red dots in the wide-area survey"
+  },
+  {
+   "bib": "2026PASJ...78.2095S",
+   "title": "Transient signatures of star–envelope collisions in little red dots",
+   "issue": "001",
+   "text": "Up to about 100 star–envelope collisions in little red dots over the nominal mission"
+  },
+  {
+   "bib": "2026arXiv261225143F",
+   "title": "A new era in strong gravitational lensing: The first cluster lens model from Roman imaging and spectroscopy",
+   "issue": "001",
+   "text": "About 370 massive galaxy clusters in the planned footprint"
+  },
+  {
+   "bib": "2026arXiv261224988G",
+   "title": "Searching for Semi-relativistic Hypervelocity Stars with the Euclid and Roman Space Telescopes",
+   "issue": "001",
+   "text": "100 to 1,000 candidate hypervelocity stars in the wide-area survey"
+  },
+  {
+   "bib": "2026arXiv261227726H",
+   "title": "An Updated SynthPop Model for Microlensing Simulations II: Predictions and Implications for the Roman Galactic Bulge Time Domain Survey",
+   "issue": "003",
+   "text": "About 88,000 detectable microlensing events in the Galactic bulge survey"
+  }
+ ],
+ "records": [
+  {
+   "key": "galaxy_z",
+   "name": "Farthest galaxy candidate",
+   "value": 11,
+   "bib": "2026arXiv261227213K",
+   "title": "A New Window on Cosmic Dawn: UV-Bright Galaxies in the First Roman Observations",
+   "issue": "001"
+  },
+  {
+   "key": "supernova_z",
+   "name": "Farthest supernova in Roman data",
+   "value": 1.03,
+   "bib": "2026TNSAN.377....1C",
+   "title": "AT 2026aniw: a photometrically classified Type Ia supernova at z ~ 1.0 in Roman WFI commissioning imaging of the PFAC field",
+   "issue": "002"
+  },
+  {
+   "key": "catalog_sources",
+   "name": "Largest catalog",
+   "value": 57500000,
+   "bib": "2026arXiv261219240T",
+   "title": "The Roman GBTDS Commissioning Catalog",
+   "issue": "001"
+  }
+ ]
+}

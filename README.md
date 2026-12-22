@@ -16,6 +16,9 @@ the paper itself before you cite or rely on anything here.
   `https://scixplorer.org/abs/<bibcode>/abstract`. `must` lists priority papers as
   `[bibcode, title, why]` and `also` lists passing mentions and news as `[bibcode, title, note]`.
   `audio`, when present, links to an AI-narrated reading of the issue.
+  `tags` gives each paper in `sections` its science goal and says whether it uses real Roman data.
+- `stats.json`: the counts behind the [statistics page](https://www.clarityorbital.com/roman-digest/stats),
+  worked out from the issues' tags each time an issue is published. The tags are chosen by AI too.
 - `audio/NNN.mp3`: that reading, compressed for speech. `.github/workflows/audio.yml` adds it after an
   issue is published.
 
