@@ -1,0 +1,169 @@
+{
+ "schema": 1,
+ "issue": "004",
+ "date": "2026-12-22",
+ "window": "Dec 21, 2026",
+ "headline": "Eight microlensing candidates in 28 hours.",
+ "subhead": "New Roman Space Telescope papers from arXiv and NASA SciX (Dec 21, 2026), summarized from their abstracts.",
+ "papers": 8,
+ "stats": [
+  [
+   "8",
+   "papers"
+  ],
+  [
+   "8",
+   "on-sky data"
+  ],
+  [
+   "4",
+   "sectors"
+  ]
+ ],
+ "glance": [
+  [
+   "Dark matter",
+   "1.81 million light curves toward the LMC give eight microlensing candidates; if none are due to primordial black holes, those of 1.35×10⁻⁹ M☉ make up less than 0.76% of halo dark matter."
+  ],
+  [
+   "Strong lenses",
+   "A search of 5.6 deg² finds 728 galaxy-scale lens candidates, 671 of them with no lens reference in NED."
+  ],
+  [
+   "Distant universe",
+   "1,874 grism redshifts and two protocluster candidates, 52 galaxy candidates at 6 < z < 10.5, and 16 little-red-dot candidates."
+  ],
+  [
+   "Stars and disks",
+   "432 secure ultracool dwarfs, 356 of them new, plus a jet-base nebula in NGC 3324 that brightened 8.5× since 2022."
+  ]
+ ],
+ "must": [
+  [
+   "2026arXiv261234368R",
+   "Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints",
+   "Eight candidates and an upper limit on low-mass primordial black holes."
+  ],
+  [
+   "2026arXiv261233956N",
+   "Galaxy-scale strong-lens candidates in Roman commissioning imaging",
+   "728 lens candidates from short commissioning exposures."
+  ],
+  [
+   "2026arXiv261235443S",
+   "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
+   "A 1,874-galaxy grism redshift catalog and two protocluster candidates."
+  ]
+ ],
+ "sections": [
+  [
+   "Dark matter and microlensing",
+   "A two-minute cadence toward the Large Magellanic Cloud tests whether primordial black holes make up dark matter.",
+   [
+    [
+     "2026arXiv261234368R",
+     "Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints",
+     "Rubin & Szapudi",
+     "arXiv",
+     [
+      "Two November visits of 6.9 and 21.2 hours give 1.81 million F146 light curves; eight events favor a finite-source lens over simple stellar-variability models, though the top-ranked source may be a foreground brown dwarf.",
+      "If the other seven are primordial black holes of 1.35×10⁻⁹ M☉, they are about 1.8% of halo dark matter, but event durations and amplifications are in tension with that. If none are, the 95% limit is below 0.76%."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Strong lensing",
+   "Commissioning images yield hundreds of new lens candidates and a close look at one lensed galaxy.",
+   [
+    [
+     "2026arXiv261233956N",
+     "Galaxy-scale strong-lens candidates in Roman commissioning imaging",
+     "Nagam & Kelly",
+     "arXiv",
+     [
+      "Neural networks rank about 920,000 galaxies in seven fields (5.6 deg²); grading by eye leaves 728 candidates: 34 secure, 254 probable and 440 possible. 671 have no lens reference in NED.",
+      "362 lie in the ecliptic band the Euclid Wide Survey excludes; the secure and probable candidates are 14–41% of the lenses forecast for Roman in the search fields."
+     ]
+    ],
+    [
+     "2026arXiv261235507Q",
+     "The First Detailed Source Reconstruction of a Strong Lens with Roman: A Structured Star-Forming System at z=1.45 behind ACT-CL J0330.9-5228",
+     "Qu, Faisst, Mehta et al.",
+     "arXiv",
+     [
+      "Five-band imaging and cluster magnification resolve DES J0330-5228 (z = 1.4547) below a kiloparsec: two peaks in the main complex, a northern elongated feature and a compact star-forming region, D.",
+      "D has the lowest median stellar mass (about 2×10⁷ M☉) and the highest median specific star formation rate; it could be a clump in a larger galaxy or the smaller partner in a minor merger."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Grism redshifts and distant galaxies",
+   "Commissioning data supply redshifts, protocluster candidates, early galaxies and little-red-dot candidates.",
+   [
+    [
+     "2026arXiv261235443S",
+     "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
+     "Sun, Wang, Padmanabhan et al.",
+     "arXiv",
+     [
+      "Grism data over 0.35 deg² in Abell 3128 give redshifts for 1,874 galaxies, about 60% of them secure from multiple emission lines; the catalog is included.",
+      "Two protocluster candidates: z ≈ 1.60 with 15 confirmed members and z ≈ 1.33 with possibly nine. Absorption features give redshifts out to z ≈ 2.3 for galaxies without emission lines."
+     ]
+    ],
+    [
+     "2026arXiv261235053T",
+     "Has Roman Broken the Universe? First Photometric Candidates and Extreme Value Statistics at z>6",
+     "Turner, Austin, Conselice et al.",
+     "arXiv",
+     [
+      "52 robust candidates at 6.0 < z < 10.5 over 1,450 arcmin² are consistent with the current cosmological model; six more at z ∼ 13 are in >3σ tension, but a large fraction are likely artifacts.",
+      "Allowing for bursty star formation removes the tension; in that case the HLWAS deep tier should detect at least one z ∼ 15 galaxy."
+     ]
+    ],
+    [
+     "2026arXiv261231550S",
+     "Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at z≈2.2 and 1.6",
+     "Sun, Yan, Finner et al.",
+     "arXiv",
+     [
+      "From 439 compact, V-shaped-SED sources in Abell 3128 and Euclid Deep Field South, prism and grism spectra give 36 redshifts and a final 16 candidates at z = 1.416–2.537.",
+      "If they are little red dots, number densities are at least 6.5×10⁻⁷ Mpc⁻³ at z ≈ 2.2 and 2.2×10⁻⁶ Mpc⁻³ at z ≈ 1.6; line widths can’t yet be measured."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Stars, disks and brown dwarfs",
+   "The first public images and slitless spectra cover star-forming regions and ultracool dwarfs.",
+   [
+    [
+     "2026arXiv261234154T",
+     "Protoplanetary Disks and Outflows in the First Public Roman Images of Orion and NGC 3324",
+     "Tata, Phan-Bao, Bouy et al.",
+     "arXiv",
+     [
+      "Against 2022 JWST images, a nebula at the base of the jet MHO 1635 in NGC 3324 brightened 8.5 ± 2.1× at 2 μm; the authors favor an accretion outburst.",
+      "In Orion, extended H₂ in the BN/KL outflow moves outward at 31 ± 7 km/s; Roman resolves 70 of 219 objects in the HST Orion Nebula Cluster atlas."
+     ]
+    ],
+    [
+     "2026arXiv261230788T",
+     "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
+     "Tata, Martín, Bouy et al.",
+     "arXiv",
+     [
+      "Slitless spectra of nine fields give 432 secure ultracool dwarfs, 356 of them new, including 40 T dwarfs, one a new T6 at about 36 pc.",
+      "No Y dwarfs found; at this depth the wide prism tier of the High Latitude Time Domain Survey would classify 45–190 T0–T7 dwarfs but well under one Y dwarf."
+     ]
+    ]
+   ]
+  ]
+ ],
+ "also": [],
+ "audio": {
+  "url": "https://drive.google.com/file/d/1oyIrnjtGJaXkDJWfaBgrXvb_3iE7BeyW/view?usp=sharing",
+  "minutes": 4
+ }
+}
