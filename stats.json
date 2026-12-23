@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "since": "2026-12-07",
- "updated": "2026-12-22",
- "issue": "004",
- "papers": 39,
- "roman_data": 23,
+ "updated": "2026-12-23",
+ "issue": "005",
+ "papers": 44,
+ "roman_data": 27,
  "unsorted": 0,
- "per_week": 18,
+ "per_week": 19,
  "goals": [
   {
    "key": "supernovae",
@@ -157,10 +157,22 @@
    "name": "Galaxies and cosmic dawn",
    "what": "How galaxies and their black holes formed and grew",
    "group": "wider",
-   "papers": 12,
-   "roman_data": 9,
+   "papers": 14,
+   "roman_data": 11,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261235731Z",
+     "title": "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
+     "issue": "005",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261237734H",
+     "title": "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=−22.5 Galaxy Candidate at z≈10",
+     "issue": "005",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261231550S",
      "title": "Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at z≈2.2 and 1.6",
@@ -240,10 +252,16 @@
    "name": "Stars and nearby galaxies",
    "what": "The Milky Way, its neighbors and the distance scale",
    "group": "wider",
-   "papers": 6,
-   "roman_data": 3,
+   "papers": 7,
+   "roman_data": 4,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261237584R",
+     "title": "Combining Roman and Gaia DR4: A Statistical Investigation of the Stellar-Substellar Boundary in the Orion Nebula Cluster",
+     "issue": "005",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261230788T",
      "title": "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
@@ -287,10 +305,16 @@
    "name": "The changing sky",
    "what": "Things that flare, fade or move, apart from Type Ia supernovae",
    "group": "wider",
-   "papers": 3,
-   "roman_data": 1,
+   "papers": 4,
+   "roman_data": 2,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261237733B",
+     "title": "Roman Space Telescope Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
+     "issue": "005",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261229773N",
      "title": "A Comparative Study of Machine Learning Approaches for Transient Detection in Roman Space Telescope Simulations",
@@ -316,10 +340,16 @@
    "name": "Data and tools",
    "what": "Software, catalogs and calibration",
    "group": "wider",
-   "papers": 3,
+   "papers": 4,
    "roman_data": 1,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261235838C",
+     "title": "Joint Prediction of Hα Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks",
+     "issue": "005",
+     "roman_data": false
+    },
     {
      "bib": "2026arXiv261229503U",
      "title": "GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning",
@@ -365,6 +395,12 @@
    "date": "2026-12-22",
    "papers": 8,
    "roman_data": 8
+  },
+  {
+   "issue": "005",
+   "date": "2026-12-23",
+   "papers": 5,
+   "roman_data": 4
   }
  ],
  "firsts": [
@@ -403,6 +439,12 @@
    "title": "Nancy Grace Roman Space Telescope: First Look at the Spectroscopic Data and Early Science Results from Commissioning",
    "issue": "004",
    "text": "First look at grism spectroscopy"
+  },
+  {
+   "bib": "2026arXiv261235731Z",
+   "title": "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
+   "issue": "005",
+   "text": "First look at the link between galaxies and intergalactic gas"
   }
  ],
  "predictions": [
@@ -447,6 +489,12 @@
    "title": "Ultracool Dwarfs in the First Public Roman Slitless Spectra",
    "issue": "004",
    "text": "45 to 190 T dwarfs in the wide prism tier of the time-domain survey"
+  },
+  {
+   "bib": "2026arXiv261237733B",
+   "title": "Roman Space Telescope Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
+   "issue": "005",
+   "text": "About 100 comets beyond 5 au detected over five years"
   }
  ],
  "records": [

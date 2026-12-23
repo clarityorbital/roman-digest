@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "issue": "005",
+ "date": "2026-12-23",
+ "window": "Dec 22, 2026",
+ "headline": "A record-bright galaxy candidate at z≈10.",
+ "subhead": "New Roman Space Telescope papers from arXiv and NASA SciX (Dec 22, 2026), summarized from their abstracts.",
+ "papers": 5,
+ "stats": [
+  [
+   "5",
+   "papers"
+  ],
+  [
+   "4",
+   "on-sky data"
+  ],
+  [
+   "3",
+   "sectors"
+  ]
+ ],
+ "glance": [
+  [
+   "Cosmic dawn",
+   "Roman-EDFS-z10, a candidate at photometric redshift 9.97 ± 0.16, would be the most luminous galaxy known at z > 9.5 if spectroscopy confirms it."
+  ],
+  [
+   "Galaxies and gas",
+   "1,247 grism-selected galaxies and DESI quasar spectra show Lyα transmission 3.2% below the cosmic mean at 4–16 comoving Mpc from the galaxies."
+  ],
+  [
+   "Solar System",
+   "Comet C/2024 R4 was losing an estimated 237 kg of dust per second; Roman could detect about 100 comets beyond 5 au over five years."
+  ],
+  [
+   "Orion",
+   "Roman plus Gaia DR4 finds relatively more brown dwarfs in the outskirts of the Orion Nebula Cluster."
+  ]
+ ],
+ "must": [
+  [
+   "2026arXiv261237734H",
+   "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=−22.5 Galaxy Candidate at z≈10",
+   "A candidate about 1 mag brighter than GN-z11, seen by both Roman and Euclid."
+  ],
+  [
+   "2026arXiv261235731Z",
+   "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
+   "Roman galaxies and DESI quasars together trace the gas around galaxies at z ≃ 2.0–2.7."
+  ],
+  [
+   "2026arXiv261237733B",
+   "Roman Space Telescope Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
+   "Dust loss, grain sizes and a nucleus size limit for a comet beyond 5 au."
+  ]
+ ],
+ "sections": [
+  [
+   "Bright galaxies and cosmic gas",
+   "Commissioning data reach from an ultra-luminous candidate at z≈10 to the gas around galaxies at cosmic noon.",
+   [
+    [
+     "2026arXiv261237734H",
+     "An Even Brighter Cosmic Dawn Revealed by Roman and Euclid: An M_UV=−22.5 Galaxy Candidate at z≈10",
+     "Harvey, de Graaff, Naidu et al.",
+     "arXiv",
+     [
+      "A search of 0.66 deg² in Euclid Deep Field South finds one candidate, Roman-EDFS-z10: z_phot = 9.97 ± 0.16, M_UV = −22.5, about 1 mag brighter than GN-z11, and independently detected in Euclid DR1.",
+      "It is marginally resolved (about 400 pc) and forming roughly 30 M☉ per year. Models without reduced dust, weaker feedback or a top-heavy initial mass function predict fewer than 0.1 such galaxies in this volume; spectroscopy is needed to confirm it."
+     ]
+    ],
+    [
+     "2026arXiv261235731Z",
+     "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
+     "Zhu, Ding, Yue et al.",
+     "arXiv",
+     [
+      "Grism spectra map 1,247 [O III]+Hβ emitters at z ≃ 2.0–2.7 over 1.09 deg². DESI quasar spectra show mean Lyα transmission 3.2% below the cosmic mean at 4–16 comoving Mpc from them.",
+      "Absorption rises with the number of neighboring galaxies, with indications of a rise with stellar mass that clustering may explain. Roman galaxies at z = 0.8–1.9 also cluster around Mg II absorbers."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Comets and young stars",
+   "Closer to home, Roman measures a distant comet’s dust and the low-mass population around the Orion Nebula Cluster.",
+   [
+    [
+     "2026arXiv261237733B",
+     "Roman Space Telescope Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
+     "Bolin, Sasli, Chickles et al.",
+     "arXiv",
+     [
+      "F146 images from November 3, 2026, show a coma 17.3″ (64,500 km) wide. Dust models give a mean loss of 237 ± 23 kg/s over the prior 150 days (217–286 kg/s across similar fits) and a nucleus radius below about 6.8 km.",
+      "Most of the modeled outer tail flux comes from grains released at 7–9 au, favoring CO₂ or CO over water ice. Roman could detect about 100 comets beyond 5 au over five years."
+     ]
+    ],
+    [
+     "2026arXiv261237584R",
+     "Combining Roman and Gaia DR4: A Statistical Investigation of the Stellar-Substellar Boundary in the Orion Nebula Cluster",
+     "Robberto",
+     "arXiv",
+     [
+      "Bayesian masses, ages and extinctions for 811 optically accessible sources beyond 1.5 pc from the cluster core, from Roman commissioning observations combined with Gaia DR4.",
+      "From 1.5–3 pc to beyond 5 pc, brown dwarfs rise relative to very-low-mass stars by 1.65× or 1.55×, depending on the atmosphere model. This fits mass segregation continuing below the hydrogen-burning limit, but segregation confined to stars isn’t excluded."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Simulations and tools",
+   "A generative model makes realistic galaxy maps for simulating Roman grism spectra.",
+   [
+    [
+     "2026arXiv261235838C",
+     "Joint Prediction of Hα Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks",
+     "Chowdhary Nagam, Mantha, Khoraminezhad et al.",
+     "arXiv",
+     [
+      "A diffusion-based generative network, trained on 60,305 IllustrisTNG (TNG50) galaxies, makes matched Hα and continuum maps for a chosen redshift, stellar mass, star-formation rate and Hα luminosity.",
+      "It outperforms a single-step network without diffusion. In simulated Roman grism spectra, the detailed shapes change emission-line profiles compared with a smooth Sérsic profile."
+     ]
+    ]
+   ]
+  ]
+ ],
+ "also": [],
+ "tags": {
+  "2026arXiv261235731Z": {
+   "goal": "galaxies",
+   "roman_data": true,
+   "first": "First look at the link between galaxies and intergalactic gas"
+  },
+  "2026arXiv261235838C": {
+   "goal": "tools",
+   "roman_data": false
+  },
+  "2026arXiv261237584R": {
+   "goal": "stars",
+   "roman_data": true
+  },
+  "2026arXiv261237733B": {
+   "goal": "transients",
+   "roman_data": true,
+   "predicts": "About 100 comets beyond 5 au detected over five years"
+  },
+  "2026arXiv261237734H": {
+   "goal": "galaxies",
+   "roman_data": true,
+   "records": {
+    "galaxy_z": 9.97
+   }
+  }
+ },
+ "audio": {
+  "url": "https://drive.google.com/file/d/1hBtFYBNNJbhDOOWXH_MlK1boTkZrj-wY/view?usp=sharing",
+  "minutes": 3
+ }
+}

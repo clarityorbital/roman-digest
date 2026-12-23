@@ -1,7 +1,14 @@
 {
  "schema": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "issues": [
+  {
+   "issue": "005",
+   "date": "2026-12-23",
+   "window": "Dec 22, 2026",
+   "headline": "A record-bright galaxy candidate at z≈10.",
+   "papers": 5
+  },
   {
    "issue": "004",
    "date": "2026-12-22",
