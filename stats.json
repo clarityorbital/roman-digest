@@ -1,22 +1,28 @@
 {
  "schema": 1,
  "since": "2026-12-07",
- "updated": "2026-12-23",
- "issue": "005",
- "papers": 44,
- "roman_data": 27,
+ "updated": "2026-12-24",
+ "issue": "006",
+ "papers": 54,
+ "roman_data": 33,
  "unsorted": 0,
- "per_week": 19,
+ "per_week": 22,
  "goals": [
   {
    "key": "supernovae",
    "name": "Supernovae",
    "what": "Type Ia supernovae as distance markers for the expansion of the universe",
    "group": "decadal",
-   "papers": 3,
+   "papers": 4,
    "roman_data": 2,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261229799H",
+     "title": "Bias-Controlled Difference Imaging for Undersampled Space-Based Observations",
+     "issue": "006",
+     "roman_data": false
+    },
     {
      "bib": "2026arXiv261229326G",
      "title": "A Higher Precision Distance to a z>2 Type Ia Supernova via Twins Embedding Spectrophotometric Standardization",
@@ -157,10 +163,22 @@
    "name": "Galaxies and cosmic dawn",
    "what": "How galaxies and their black holes formed and grew",
    "group": "wider",
-   "papers": 14,
-   "roman_data": 11,
+   "papers": 16,
+   "roman_data": 13,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261229260M",
+     "title": "Rubin and Roman’s First View of Little Red Dot Candidates at z ≲ 1",
+     "issue": "006",
+     "roman_data": true
+    },
+    {
+     "bib": "2026arXiv261237915M",
+     "title": "RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy",
+     "issue": "006",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261235731Z",
      "title": "RomanXYZ III. A First Look at the Intergalactic Medium-Galaxy Connection at Cosmic Noon with Roman Grism Spectroscopy",
@@ -252,10 +270,22 @@
    "name": "Stars and nearby galaxies",
    "what": "The Milky Way, its neighbors and the distance scale",
    "group": "wider",
-   "papers": 7,
-   "roman_data": 4,
+   "papers": 9,
+   "roman_data": 5,
    "stage": "data",
    "list": [
+    {
+     "bib": "2027AJ....173....7F",
+     "title": "An Empirical Extinction Law for Gaia+LSST+Roman+Euclid Filters from KOALA/ATLAS9 Models",
+     "issue": "006",
+     "roman_data": false
+    },
+    {
+     "bib": "2026TNSAN.373....1S",
+     "title": "Roman WFI Detection of Orbital Modulation at the Position of the Black Widow Pulsar PSR J1641+3627G in M13",
+     "issue": "006",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261237584R",
      "title": "Combining Roman and Gaia DR4: A Statistical Investigation of the Stellar-Substellar Boundary in the Orion Nebula Cluster",
@@ -305,10 +335,28 @@
    "name": "The changing sky",
    "what": "Things that flare, fade or move, apart from Type Ia supernovae",
    "group": "wider",
-   "papers": 4,
-   "roman_data": 2,
+   "papers": 7,
+   "roman_data": 5,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026TNSAN.367....1W",
+     "title": "Discovery of Three Multi-Band Infrared Transients (AT 2026amvp, AT 2026amvq, AT 2026amvr) in Roman Commissioning Field PID 1084 (PFAC)",
+     "issue": "006",
+     "roman_data": true
+    },
+    {
+     "bib": "2026TNSAN.385....1G",
+     "title": "Confirmation of two transients identified by the RAPID pipeline in the Roman commissioning data, both associated with the same galaxy at z=0.77 in the COSMOS field",
+     "issue": "006",
+     "roman_data": true
+    },
+    {
+     "bib": "2026TNSAN.386....1Y",
+     "title": "Four blue transients in Roman WFI commissioning images, including AT 2026anre, a possible Type Ia supernova near z = 0.65 with a Roman prism spectrum",
+     "issue": "006",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261237733B",
      "title": "Roman Space Telescope Characterization of Distant Activity in Comet C/2024 R4 (PANSTARRS) at 5.3 au",
@@ -340,10 +388,22 @@
    "name": "Data and tools",
    "what": "Software, catalogs and calibration",
    "group": "wider",
-   "papers": 4,
+   "papers": 6,
    "roman_data": 1,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261225715A",
+     "title": "A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry",
+     "issue": "006",
+     "roman_data": false
+    },
+    {
+     "bib": "2026arXiv261238508L",
+     "title": "A SPHEREx Spectral Background Atlas of the Roman Galactic Plane Survey Footprint",
+     "issue": "006",
+     "roman_data": false
+    },
     {
      "bib": "2026arXiv261235838C",
      "title": "Joint Prediction of Hα Line Emission and Continuum Maps for the Nancy Grace Roman Space Telescope via Conditional Generative Adversarial Networks",
@@ -401,6 +461,12 @@
    "date": "2026-12-23",
    "papers": 5,
    "roman_data": 4
+  },
+  {
+   "issue": "006",
+   "date": "2026-12-24",
+   "papers": 10,
+   "roman_data": 6
   }
  ],
  "firsts": [

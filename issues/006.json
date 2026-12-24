@@ -1,0 +1,257 @@
+{
+ "schema": 1,
+ "issue": "006",
+ "date": "2026-12-24",
+ "window": "Dec 23, 2026",
+ "headline": "Roman uncovers a protocluster core at z=1.41.",
+ "subhead": "New Roman Space Telescope papers from arXiv and NASA SciX (Dec 23, 2026), summarized from their abstracts.",
+ "papers": 15,
+ "stats": [
+  [
+   "15",
+   "papers"
+  ],
+  [
+   "6",
+   "on-sky data"
+  ],
+  [
+   "4",
+   "sectors"
+  ]
+ ],
+ "glance": [
+  [
+   "Protocluster",
+   "Grism spectra reveal OD1.4, a core of 20 emission-line galaxies at z=1.41, inside a structure with 108 Roman members within 10 comoving Mpc."
+  ],
+  [
+   "Little red dots",
+   "Of 20 Rubin-selected candidates measured in Roman images, 14 show extended emission and 6 stay unresolved."
+  ],
+  [
+   "Transients",
+   "Three AstroNotes report nine transients in commissioning images, one with a prism spectrum that fits a Type Ia supernova near z=0.65."
+  ],
+  [
+   "Earlier papers",
+   "Ten of the 15 papers are older ones our search had missed: eight in the sectors below and two technical reports."
+  ]
+ ],
+ "must": [
+  [
+   "2026arXiv261237915M",
+   "RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy",
+   "Roman finds the core that ties two known galaxy concentrations into one assembling structure."
+  ],
+  [
+   "2026arXiv261229260M",
+   "Rubin and Roman’s First View of Little Red Dot Candidates at z ≲ 1",
+   "A 1,500 deg² Rubin search, with Roman’s sharper images checking 20 candidates."
+  ],
+  [
+   "2026arXiv261229799H",
+   "Bias-Controlled Difference Imaging for Undersampled Space-Based Observations",
+   "Open-source transient photometry with flux biases within 0.1% on simulated Roman images."
+  ]
+ ],
+ "sections": [
+  [
+   "Protoclusters and little red dots",
+   "Commissioning spectra and images show a structure coming together at cosmic noon and check little red dot candidates at z ≲ 1.",
+   [
+    [
+     "2026arXiv261237915M",
+     "RomanXYZ IV. Witnessing the Assembly of a Protocluster Complex at Cosmic Noon with Roman Grism Spectroscopy",
+     "Ma, Zhu, Egami et al.",
+     "arXiv",
+     [
+      "Grism spectra of the Euclid Deep Field North reveal a previously unrecognized core at z=1.41, OD1.4: 20 emission-line galaxies within a projected 2 comoving Mpc, in a larger structure with 108 Roman members within 10 comoving Mpc.",
+      "Two neighboring peaks match known concentrations around radio galaxy 7C 1756+6520 and in EDF-N 8. The broad-line AGN fraction is about 4× the field value; similar simulated cores typically grow into clusters above 10¹⁴ M☉ by z=0."
+     ]
+    ],
+    [
+     "2026arXiv261229260M",
+     "Rubin and Roman’s First View of Little Red Dot Candidates at z ≲ 1",
+     "Marcelo, Auchettl, Di Matteo et al.",
+     "arXiv",
+     [
+      "Six-band Rubin DP2 photometry over about 1,500 deg² gives 5,814 compact candidates, and 320 in a more uniform 76.1 deg² region with best-fit template redshifts of 0.45 ≤ z < 1.05.",
+      "In Roman commissioning images of 20 candidates with measurable shapes, 14 show extended emission and 6 remain unresolved. The search sets an upper bound on the number density its selection recovers."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Supernovae and transients",
+   "Three short notes report new transients in commissioning images, and a new method aims to measure their brightness without bias.",
+   [
+    [
+     "2026TNSAN.386....1Y",
+     "Four blue transients in Roman WFI commissioning images, including AT 2026anre, a possible Type Ia supernova near z = 0.65 with a Roman prism spectrum",
+     "Yoo",
+     "TNS AstroNote",
+     [
+      "Four transients in program 1084 images appeared between November 6 and December 1, 2026, at F129 = 24.2 to 24.8 AB on December 1.",
+      "AT 2026anre lies 0.09″ from the center of an edge-on galaxy; its light curve and noisy prism spectrum each fit a Type Ia template near z=0.65. The author claims no classification, and the other three have no spectrum."
+     ]
+    ],
+    [
+     "2026TNSAN.385....1G",
+     "Confirmation of two transients identified by the RAPID pipeline in the Roman commissioning data, both associated with the same galaxy at z=0.77 in the COSMOS field",
+     "Gkini, Bostroem, Everetts et al.",
+     "TNS AstroNote",
+     [
+      "AT 2026anfk and AT 2026anmo are 0.82″ apart in the COSMOS field and associated with one galaxy, COSMOS-Web ID 516280, at spectroscopic redshift 0.77.",
+      "The note also places constraints on when the two events began."
+     ]
+    ],
+    [
+     "2026TNSAN.367....1W",
+     "Discovery of Three Multi-Band Infrared Transients (AT 2026amvp, AT 2026amvq, AT 2026amvr) in Roman Commissioning Field PID 1084 (PFAC)",
+     "Wolk",
+     "TNS AstroNote",
+     [
+      "A blind difference-imaging search of 0.0142 deg² in the PFAC Deep Field finds three near-infrared supernova candidates, one of them near-nuclear.",
+      "All three were rising at the final public commissioning epoch, December 1, 2026. Each is detected in 3–4 filters and 4–7 detectors, with 0 of 6 false positives in split-half null controls."
+     ]
+    ],
+    [
+     "2026arXiv261229799H",
+     "Bias-Controlled Difference Imaging for Undersampled Space-Based Observations",
+     "Hu, Li, Sako et al.",
+     "arXiv",
+     [
+      "The open-source package UNDULA models the static scene across exposures and subtracts it on native detector pixels, without resampling, for arbitrary pointings, roll angles and varying PSFs.",
+      "On simulated, severely undersampled Roman F106 images of a supernova host, flux biases are within 0.1%, versus several percent for PSF-matched drizzle baselines. It is also shown on real JWST/NIRCam F090W images."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Stars and the Milky Way",
+   "Roman catches a pulsar’s companion changing brightness, and two reference works prepare for dusty Galactic fields.",
+   [
+    [
+     "2026TNSAN.373....1S",
+     "Roman WFI Detection of Orbital Modulation at the Position of the Black Widow Pulsar PSR J1641+3627G in M13",
+     "Stinga",
+     "TNS AstroNote",
+     [
+      "In 118 F146 coadds of globular cluster M13 from October 2, 2026, the flux at the pulsar’s position varies at its 2.89-hour orbital period, with semi-amplitudes of 0.08 and 0.09 μJy in two analyses.",
+      "Maximum light is at orbital phase 0.73 ± 0.02, close to 0.75, where the heated side of the companion faces Earth, so the author attributes the signal to the companion."
+     ]
+    ],
+    [
+     "2026arXiv261238508L",
+     "A SPHEREx Spectral Background Atlas of the Roman Galactic Plane Survey Footprint",
+     "Lim, Kang & Kim",
+     "arXiv",
+     [
+      "A 100-channel atlas of the infrared background from 0.75 to 5 μm across the survey’s 691 deg² wide-field footprint, built from SPHEREx Data Release 1.",
+      "The Galactic midplane is generally fainter than strips 1.2°–2° away at short wavelengths; the ratio rises above 1 near 1.5 μm overall and near 2 μm toward the bulge. A good reference field at one wavelength may be poor at another."
+     ]
+    ],
+    [
+     "2027AJ....173....7F",
+     "An Empirical Extinction Law for Gaia+LSST+Roman+Euclid Filters from KOALA/ATLAS9 Models",
+     "Ferreira & Barbuy",
+     "AJ",
+     [
+      "A fast empirical function gives extinction in Gaia, LSST, Roman and Euclid bands from A_V, R_V and effective temperature. Internal precision is 0.01 to 0.0001 for every band but the bluest, LSST u.",
+      "Added to the SIESTA code and fitted to three significantly extincted star clusters observed by Gaia (NGC 6259, NGC 6366 and King 11), the fuller extinction law considerably improves the accuracy of their characterization."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Gravitational waves",
+   "A new formalism asks whether star positions in Roman’s bulge survey could reveal passing gravitational waves.",
+   [
+    [
+     "2026arXiv261225715A",
+     "A Relativistic Velocity Aberration-Free Window into Measuring Gravitational Waves with Astrometry",
+     "Anderson, Chang & Pardo",
+     "arXiv",
+     [
+      "Two spatial modes of relative star positions respond to gravitational waves but not to differential velocity aberration, the error from uncertain pointing and orbital velocity.",
+      "Given an accurate enough focal-plane model, they cut through a gap of about 10 orders of magnitude between that error and the signal. Simulations apply the method to the Galactic Bulge Time Domain Survey."
+     ]
+    ]
+   ]
+  ]
+ ],
+ "also": [
+  [
+   "2026arXiv261239760G",
+   "JWST weak-lensing analysis pipeline (JEWELS) and its application to seven galaxy clusters imaged for the PEARLS and UNCOVER surveys",
+   "Golubchik et al., arXiv: a public JWST pipeline for mapping cluster mass; names Roman’s wide surveys as a future use."
+  ],
+  [
+   "2026arXiv261238155W",
+   "Pulsational Stability of Red Supergiants: Metallicity Dependence, New Stability Thresholds, and Implications for Supernova Progenitors",
+   "Wajima & Maeda, arXiv: stellar models that list Roman among the facilities able to test them."
+  ],
+  [
+   "2026PhyW...39...26D",
+   "When the sky becomes a dataset",
+   "Physics World: de Grijs on how the Roman mission could change the practice of astronomy."
+  ],
+  [
+   "2026romanrept..856D",
+   "Roman SOC Science Validation Report for SOC Release 3 DMS",
+   "Desjardins et al., Roman Technical Report: science validation of the Science Operations Center’s DMS Release 3."
+  ],
+  [
+   "2026romanrept..974D",
+   "Roman SOC Science Validation Report for SOC Release 4 DMS",
+   "Diaz et al., Roman Technical Report: the same validation report for DMS Release 4."
+  ]
+ ],
+ "tags": {
+  "2026TNSAN.367....1W": {
+   "goal": "transients",
+   "roman_data": true
+  },
+  "2026TNSAN.373....1S": {
+   "goal": "stars",
+   "roman_data": true
+  },
+  "2026TNSAN.385....1G": {
+   "goal": "transients",
+   "roman_data": true
+  },
+  "2026TNSAN.386....1Y": {
+   "goal": "transients",
+   "roman_data": true
+  },
+  "2026arXiv261225715A": {
+   "goal": "tools",
+   "roman_data": false
+  },
+  "2026arXiv261229260M": {
+   "goal": "galaxies",
+   "roman_data": true
+  },
+  "2026arXiv261229799H": {
+   "goal": "supernovae",
+   "roman_data": false
+  },
+  "2026arXiv261237915M": {
+   "goal": "galaxies",
+   "roman_data": true
+  },
+  "2026arXiv261238508L": {
+   "goal": "tools",
+   "roman_data": false
+  },
+  "2027AJ....173....7F": {
+   "goal": "stars",
+   "roman_data": false
+  }
+ },
+ "audio": {
+  "url": "https://drive.google.com/file/d/13juflSxSmg37cWvmPFSRdbxzP4VeyNem/view?usp=sharing",
+  "minutes": 4
+ }
+}

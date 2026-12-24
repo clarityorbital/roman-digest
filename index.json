@@ -1,7 +1,14 @@
 {
  "schema": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "issues": [
+  {
+   "issue": "006",
+   "date": "2026-12-24",
+   "window": "Dec 23, 2026",
+   "headline": "Roman uncovers a protocluster core at z=1.41.",
+   "papers": 15
+  },
   {
    "issue": "005",
    "date": "2026-12-23",
