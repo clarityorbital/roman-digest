@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "issue": "007",
+ "date": "2026-12-25",
+ "window": "Dec 24, 2026",
+ "headline": "Roman spectra back up DESI’s quasar redshifts.",
+ "subhead": "New Roman Space Telescope papers from arXiv and NASA SciX (Dec 24, 2026), summarized from their abstracts.",
+ "papers": 2,
+ "stats": [
+  [
+   "2",
+   "papers"
+  ],
+  [
+   "1",
+   "on-sky data"
+  ],
+  [
+   "2",
+   "sectors"
+  ]
+ ],
+ "glance": [
+  [
+   "Quasars",
+   "Commissioning grism spectra of 715 DESI quasars: in a 340-quasar comparison, 95% agree with DESI redshifts within 1,000 km/s."
+  ],
+  [
+   "Microlensing",
+   "Keck imaging measures a planet’s mass to 2% and disagrees with a lens-brightness method; Roman will use variants of that method."
+  ]
+ ],
+ "must": [],
+ "sections": [
+  [
+   "Quasars in the grism",
+   "Paired with DESI’s optical spectra, Roman’s commissioning grism data cover quasars from the rest-frame UV to the near-infrared.",
+   [
+    [
+     "2026arXiv261240201W",
+     "Near-IR spectroscopy for DESI quasars from Roman first-look grism data",
+     "Wu, Shen, Zhuang et al.",
+     "arXiv",
+     [
+      "Commissioning grism spectra (1.0–1.9 μm) of 715 DESI DR1 quasars reach a median continuum S/N of 5 per pixel; 446 at 0.08 ≲ z ≲ 4.57 have good quality and at least one emission line. Of 340 quasars, 79% match DESI redshifts within 500 km/s and 95% within 1,000 km/s.",
+      "The Eigenvector 1 sequence known from low-redshift quasars is also present at z ∼ 2, and quasars with larger C IV blueshifts show higher optical Fe II/Hβ ratios. Black-hole masses from UV and optical broad lines agree overall, with significant scatter for some objects."
+     ]
+    ]
+   ]
+  ],
+  [
+   "Weighing microlensing planets",
+   "A precise planet mass from Keck tests a method that matters for Roman’s planet census.",
+   [
+    [
+     "2026arXiv261240381R",
+     "A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging",
+     "Ryu, Li, Wu et al.",
+     "arXiv",
+     [
+      "Keck adaptive-optics images taken 8.914 years after the event’s peak resolve the lens and source. They give a planet of 7.88 M⊕ (± 2.0%) around a host of 0.390 M☉ (± 1.4%), at 1.464 kpc (± 1.4%).",
+      "The traditional method, which uses the lens’s brightness, implies masses at least 25% bigger. Calibration or the mass–luminosity relation may be involved, which could affect the method more broadly; Roman will use variants of it to measure the planetary mass function."
+     ]
+    ]
+   ]
+  ]
+ ],
+ "also": [],
+ "tags": {
+  "2026arXiv261240201W": {
+   "goal": "galaxies",
+   "roman_data": true
+  },
+  "2026arXiv261240381R": {
+   "goal": "microlensing",
+   "roman_data": false
+  }
+ },
+ "audio": {
+  "url": "https://drive.google.com/file/d/17DXjPKlI3kXJxj_6gBW7VTTdcLWbjM-_/view?usp=sharing",
+  "minutes": 2
+ }
+}

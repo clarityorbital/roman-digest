@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "since": "2026-12-07",
- "updated": "2026-12-24",
- "issue": "006",
- "papers": 54,
- "roman_data": 33,
+ "updated": "2026-12-25",
+ "issue": "007",
+ "papers": 56,
+ "roman_data": 34,
  "unsorted": 0,
  "per_week": 22,
  "goals": [
@@ -111,10 +111,16 @@
    "name": "Planets by microlensing",
    "what": "The census of cold and free-floating planets toward the Galactic bulge",
    "group": "decadal",
-   "papers": 3,
+   "papers": 4,
    "roman_data": 2,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261240381R",
+     "title": "A 2% Mass Measurement of Microlensing Planet OGLE-2017-BLG-1434Lb From Keck Imaging",
+     "issue": "007",
+     "roman_data": false
+    },
     {
      "bib": "2026arXiv261234368R",
      "title": "Carpe Diem! 28 Hours of Roman Observations of the Large Magellanic Cloud: Eight Microlensing Candidates and Dark Matter Constraints",
@@ -163,10 +169,16 @@
    "name": "Galaxies and cosmic dawn",
    "what": "How galaxies and their black holes formed and grew",
    "group": "wider",
-   "papers": 16,
-   "roman_data": 13,
+   "papers": 17,
+   "roman_data": 14,
    "stage": "data",
    "list": [
+    {
+     "bib": "2026arXiv261240201W",
+     "title": "Near-IR spectroscopy for DESI quasars from Roman first-look grism data",
+     "issue": "007",
+     "roman_data": true
+    },
     {
      "bib": "2026arXiv261229260M",
      "title": "Rubin and Roman’s First View of Little Red Dot Candidates at z ≲ 1",
@@ -467,6 +479,12 @@
    "date": "2026-12-24",
    "papers": 10,
    "roman_data": 6
+  },
+  {
+   "issue": "007",
+   "date": "2026-12-25",
+   "papers": 2,
+   "roman_data": 1
   }
  ],
  "firsts": [

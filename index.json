@@ -1,7 +1,14 @@
 {
  "schema": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "issues": [
+  {
+   "issue": "007",
+   "date": "2026-12-25",
+   "window": "Dec 24, 2026",
+   "headline": "Roman spectra back up DESI’s quasar redshifts.",
+   "papers": 2
+  },
   {
    "issue": "006",
    "date": "2026-12-24",
